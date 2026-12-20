@@ -1,0 +1,27 @@
+{
+  "nuee/flacon": {
+    "desktop": 120,
+    "mobile": 60,
+    "placeholder": false
+  },
+  "nuee/brume": {
+    "desktop": 120,
+    "mobile": 60,
+    "placeholder": false
+  },
+  "nuee/eclosion": {
+    "desktop": 120,
+    "mobile": 60,
+    "placeholder": false
+  },
+  "nuee/goutte": {
+    "desktop": 120,
+    "mobile": 60,
+    "placeholder": false
+  },
+  "nuee/aube": {
+    "desktop": 120,
+    "mobile": 60,
+    "placeholder": false
+  }
+}
